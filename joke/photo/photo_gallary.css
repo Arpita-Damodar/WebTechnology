@@ -1,0 +1,39 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    #card {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    #card div {
+      background: #fff;
+      padding: 10px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+    }
+    #card img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 20px;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
